@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nicoletto Parripizza | Pizzas a la parrilla y a la piedra en Almagro y Caballito</title>
+<meta name="description" content="Pizzería y parrilla de barrio en Almagro y Caballito, CABA. Pizzas a la parrilla, a la piedra y media masa, sándwiches XXL en pan de pizza, empanadas y minutas. Delivery y take away por WhatsApp.">
+<meta name="theme-color" content="#201c1a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Nicoletto Parripizza | Pizzas y parrilla en Almagro y Caballito">
+<meta property="og:description" content="Pizzas a la parrilla, a la piedra y media masa. Delivery y take away. Pedí por WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%95%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Nicoletto Parripizza",
+  "servesCuisine": ["Pizza", "Parrilla", "Empanadas"],
+  "telephone": "+54 9 11 3936-5419",
+  "sameAs": ["https://www.instagram.com/nicolettook/", "https://www.instagram.com/nicolettoparripizza/"],
+  "department": [
+    { "@type": "Restaurant", "name": "Nicoletto Parripizza Almagro", "address": { "@type": "PostalAddress", "streetAddress": "Venezuela 4202", "addressLocality": "Almagro, Ciudad Autónoma de Buenos Aires", "addressCountry": "AR" }, "telephone": ["+54 11 4901-6802", "+54 11 4901-1820"] },
+    { "@type": "Restaurant", "name": "Nicoletto Parripizza Caballito", "address": { "@type": "PostalAddress", "streetAddress": "Rosario 99", "addressLocality": "Caballito, Ciudad Autónoma de Buenos Aires", "addressCountry": "AR" }, "telephone": ["+54 11 4901-6802", "+54 11 4901-1820"] }
+  ],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday"], "opens": "11:00", "closes": "15:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday"], "opens": "20:00", "closes": "23:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "11:00", "closes": "15:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday", "Sunday"], "opens": "20:00", "closes": "23:59" }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --ladrillo:#9c2a1c;
+  --tomate:#c8341d;
+  --carbon:#201c1a;
+  --carbon-2:#2d2724;
+  --crema:#f6ebd4;
+  --crema-2:#ecdcba;
+  --dorado:#d9b35f;
+  --verde:#25d366;
+  --display:"Alfa Slab One","Rockwell","Georgia",serif;
+  --texto:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --borde:2.5px solid var(--carbon);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--carbon);font-family:var(--texto);font-size:1.0625rem;line-height:1.55}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;margin:0}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--dorado);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,68rem);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+svg{display:block}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.25rem;padding:.8rem 1.5rem;border:var(--borde);border-radius:.4rem;font:800 1.05rem/1 var(--texto);text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn svg{width:1.4rem;height:1.4rem;flex:none}
+.btn-rojo{background:var(--tomate);color:var(--crema);border-color:var(--crema);box-shadow:4px 4px 0 var(--dorado)}
+.btn-rojo:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--dorado)}
+.btn-rojo:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--dorado)}
+.btn-claro{background:var(--crema);color:var(--carbon);box-shadow:4px 4px 0 var(--carbon)}
+.btn-claro:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--carbon)}
+
+/* barra superior */
+.top{background:var(--carbon);color:var(--crema);padding-top:env(safe-area-inset-top,0)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.75rem}
+.marca{font-family:var(--display);font-size:1.35rem;text-decoration:none;line-height:1}
+.marca small{display:block;font-family:var(--texto);font-weight:600;font-size:.8rem;color:var(--dorado);letter-spacing:.04em;margin-top:.2rem}
+.top nav{display:none;gap:1.5rem;font-weight:600}
+.top nav a{text-decoration:none}
+.top nav a:hover{color:var(--dorado)}
+.top .btn{min-height:2.6rem;padding:.5rem 1rem;font-size:.95rem;box-shadow:3px 3px 0 var(--dorado)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--carbon);color:var(--crema);padding:2.5rem 0 4.5rem;border-bottom:6px solid var(--tomate)}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(2.5rem,10.5vw,5.6rem);max-width:13ch;animation:subir .7s cubic-bezier(.2,.8,.2,1) both}
+.hero .bajada{margin-top:1.25rem;max-width:30rem;font-size:1.15rem;color:var(--crema-2)}
+.modos{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem;padding:0;list-style:none}
+.modos li{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .9rem .45rem .7rem;border:2px solid var(--dorado);border-radius:99px;font-weight:800;color:var(--dorado)}
+.modos svg{width:1.4rem;height:1.4rem}
+.hero .acciones{display:flex;flex-wrap:wrap;align-items:center;gap:1.1rem 1.5rem;margin-top:2rem}
+.estado{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;color:var(--crema-2)}
+.estado::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:var(--dorado)}
+.estado.abierto::before{background:var(--verde);box-shadow:0 0 0 4px rgba(37,211,102,.25)}
+.estado.cerrado::before{background:var(--tomate)}
+.pizza-deco{position:absolute;right:-9rem;bottom:-9rem;width:22rem;height:22rem;opacity:.95;animation:girar 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes subir{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes girar{from{opacity:0;transform:rotate(-50deg) scale(.85)}to{opacity:.95;transform:none}}
+
+/* como pedir */
+.pasos{background:var(--dorado);border-bottom:var(--borde)}
+.pasos ol{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.pasos li{display:flex;gap:1rem;align-items:center;padding:1rem 0;border-top:2px solid rgba(32,28,26,.25)}
+.pasos li:first-child{border-top:0}
+.pasos .n{flex:none;display:grid;place-items:center;width:2.6rem;height:2.6rem;border:var(--borde);border-radius:50%;background:var(--crema);font-family:var(--display);font-size:1.2rem}
+.pasos strong{display:block;font-weight:800}
+
+/* menu */
+.seccion{padding:3.5rem 0}
+.seccion h2{font-size:clamp(2rem,7vw,3.2rem)}
+.seccion .intro{margin-top:.8rem;max-width:34rem}
+.tabs{display:grid;grid-template-columns:1fr;gap:.6rem;margin-top:2rem}
+.tab{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;padding:.8rem 1rem;border:var(--borde);border-radius:.4rem;background:var(--crema);color:var(--carbon);font:800 1.02rem/1.2 var(--texto);text-align:left;cursor:pointer;transition:background .15s,color .15s}
+.tab span{font-weight:400;font-size:.9rem}
+.tab:hover{background:var(--crema-2)}
+.tab[aria-selected="true"]{background:var(--carbon);color:var(--crema);box-shadow:4px 4px 0 var(--tomate)}
+.panel{margin-top:1.75rem}
+.panel[hidden]{display:none}
+.coccion{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:1.25rem;padding:.9rem 1rem;border:var(--borde);border-radius:.4rem;background:var(--dorado)}
+.coccion p{flex:1 1 100%;font-weight:800}
+.coccion b{padding:.3rem .8rem;border:2px solid var(--carbon);border-radius:99px;background:var(--crema);font-weight:800}
+.platos{display:grid;gap:1rem;margin:0;padding:0;list-style:none}
+.plato{position:relative;display:flex;flex-direction:column;gap:.35rem;padding:1.1rem 1.1rem 1rem;border:var(--borde);border-radius:.4rem;background:#fbf4e3;box-shadow:5px 5px 0 var(--carbon)}
+.plato h3{font-size:1.35rem}
+.plato p{color:#4a413c}
+.plato .pedir{margin-top:.5rem;align-self:flex-start;display:inline-flex;align-items:center;gap:.4rem;padding:.35rem 0;font-weight:800;color:var(--ladrillo);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.plato .pedir svg{width:1.1rem;height:1.1rem}
+.plato.estrella{background:var(--tomate);color:var(--crema);box-shadow:5px 5px 0 var(--dorado);border-color:var(--carbon)}
+.plato.estrella p{color:var(--crema)}
+.plato.estrella .pedir{color:var(--crema)}
+.sello{align-self:flex-start;padding:.25rem .7rem;border:2px solid var(--carbon);border-radius:99px;background:var(--dorado);color:var(--carbon);font-weight:800;font-size:.85rem}
+.nota{margin-top:1.75rem;padding:1rem 1.1rem;border-left:6px solid var(--tomate);background:var(--crema-2);font-weight:600}
+
+/* sucursales */
+.sucursales{background:var(--ladrillo);color:var(--crema)}
+.sucursales .intro{color:var(--crema-2)}
+.sucursales .estado{margin-top:1rem}
+.locales{display:grid;gap:1.5rem;margin-top:2rem}
+.local{display:flex;flex-direction:column;gap:1.1rem;padding:1.4rem;border:var(--borde);border-radius:.4rem;background:var(--crema);color:var(--carbon);box-shadow:6px 6px 0 var(--carbon)}
+.local h3{font-size:1.7rem}
+.local .zona{margin-top:.2rem;font-weight:800;color:var(--ladrillo)}
+.dato{display:flex;gap:.8rem;align-items:flex-start}
+.dato svg{flex:none;width:1.4rem;height:1.4rem;margin-top:.15rem;color:var(--ladrillo)}
+.dato strong{display:block}
+.dato a{font-weight:800}
+.horarios{margin:0;display:grid;gap:.1rem;width:100%}
+.horarios div{display:flex;justify-content:space-between;gap:1rem;padding:.4rem .6rem;border-radius:.3rem}
+.horarios dt{font-weight:600}
+.horarios dd{margin:0;font-weight:800;text-align:right}
+.horarios .hoy{background:var(--dorado)}
+.local .btn{margin-top:auto;width:100%}
+
+/* pie */
+.pie{background:var(--carbon);color:var(--crema);padding:3rem 0 6.5rem}
+.pie .wrap{display:grid;gap:1.75rem}
+.pie .marca{font-size:1.8rem}
+.redes{display:flex;flex-wrap:wrap;gap:.75rem;margin:0;padding:0;list-style:none}
+.redes a{display:inline-flex;align-items:center;gap:.5rem;padding:.55rem 1rem;border:2px solid var(--dorado);border-radius:99px;color:var(--dorado);font-weight:800;text-decoration:none}
+.redes a:hover{background:var(--dorado);color:var(--carbon)}
+.redes svg{width:1.3rem;height:1.3rem}
+.pie small{color:var(--crema-2)}
+
+/* whatsapp flotante */
+.wa{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:max(1rem,env(safe-area-inset-bottom,0px));z-index:50;display:grid;place-items:center;width:3.75rem;height:3.75rem;border:var(--borde);border-radius:50%;background:var(--verde);color:var(--carbon);box-shadow:4px 4px 0 var(--carbon);transition:transform .15s}
+.wa:hover{transform:scale(1.07)}
+.wa svg{width:2rem;height:2rem}
+
+@media (min-width:720px){
+  .top nav{display:flex}
+  .tabs{grid-template-columns:repeat(3,1fr)}
+  .platos{grid-template-columns:repeat(2,1fr)}
+  .pasos ol{grid-template-columns:repeat(3,1fr);gap:2rem}
+  .pasos li{border-top:0}
+  .locales{grid-template-columns:repeat(2,1fr)}
+  .pizza-deco{right:-4rem;bottom:-6rem;width:32rem;height:32rem}
+  .hero{padding:4.5rem 0 6rem}
+  .seccion{padding:5rem 0}
+  .pie .wrap{grid-template-columns:1fr auto;align-items:end}
+  .pie small{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Nicoletto Parripizza, inicio">Nicoletto<small>Parripizza</small></a>
+    <nav aria-label="Principal">
+      <a href="#menu">Menú</a>
+      <a href="#sucursales">Sucursales</a>
+    </nav>
+    <a class="btn btn-rojo" href="https://wa.me/5491139365419?text=Hola%20Nicoletto!%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">Pedir</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Pizzas a la parrilla, a la piedra y media masa</h1>
+      <p class="bajada">Pizzería y parrilla de barrio en Almagro y Caballito. Pedila por WhatsApp y recibila en tu casa o pasá a buscarla.</p>
+      <ul class="modos" aria-label="Formas de pedir">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17.5" r="2.5"/><circle cx="18.5" cy="17.5" r="2.5"/><path d="M8 17.5h7l-3-8h-3M15 9.5h2.5l1 8M6 6h4"/></svg>
+          Delivery
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          Take away
+        </li>
+      </ul>
+      <div class="acciones">
+        <a class="btn btn-rojo" href="https://wa.me/5491139365419?text=Hola%20Nicoletto!%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.2 15.3l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 0 1 12 3.8zM8.6 7.3c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4l-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.200-.5-2.300-1.400-.9-.8-1.400-1.700-1.600-2-.2-.3 0-.4.100-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.100c-.2-.5-.4-.5-.6-.5h-.7z"/></svg>
+          Pedir por WhatsApp
+        </a>
+        <span class="estado" id="estado" role="status">Consultá el horario de hoy</span>
+      </div>
+    </div>
+
+    <!-- pizza decorativa en SVG: sin imágenes externas -->
+    <svg class="pizza-deco" viewBox="0 0 200 200" aria-hidden="true">
+      <defs>
+        <clipPath id="queso"><circle cx="100" cy="100" r="74"/></clipPath>
+      </defs>
+      <circle cx="100" cy="100" r="96" fill="#c98a3b"/>
+      <circle cx="100" cy="100" r="88" fill="#e0a850"/>
+      <circle cx="100" cy="100" r="80" fill="#c8341d"/>
+      <circle cx="100" cy="100" r="74" fill="#f1d28a"/>
+      <g clip-path="url(#queso)" stroke="#201c1a" stroke-opacity=".35" stroke-width="5" stroke-linecap="round">
+        <path d="M10 60L140 190M10 90L110 190M10 120L80 190M40 20L180 160M80 8L190 118M120 6L194 80"/>
+      </g>
+      <g fill="#c8341d">
+        <circle cx="70" cy="70" r="11"/><circle cx="128" cy="62" r="11"/><circle cx="142" cy="116" r="11"/>
+        <circle cx="96" cy="140" r="11"/><circle cx="58" cy="118" r="11"/><circle cx="100" cy="96" r="9"/>
+      </g>
+      <g fill="#4d7a35">
+        <path d="M116 88c8-8 18-6 20 0-6 8-16 8-20 0z"/><path d="M62 92c-8-6-8-16-2-18 8 4 8 14 2 18z"/><path d="M84 116c8 0 14 8 10 14-8 0-12-8-10-14z"/>
+      </g>
+      <g stroke="#201c1a" stroke-opacity=".5" stroke-width="2"><path d="M100 26v148M26 100h148M48 48l104 104M152 48L48 152"/></g>
+    </svg>
+  </section>
+
+  <section class="pasos" aria-labelledby="t-pasos">
+    <div class="wrap">
+      <h2 class="sr" id="t-pasos">Cómo pedir</h2>
+      <ol>
+        <li><span class="n" aria-hidden="true">1</span><div><strong>Elegí del menú</strong>Pizza, sándwich, empanadas o minutas.</div></li>
+        <li><span class="n" aria-hidden="true">2</span><div><strong>Escribinos por WhatsApp</strong>Te confirmamos el pedido y la demora.</div></li>
+        <li><span class="n" aria-hidden="true">3</span><div><strong>Recibilo o retiralo</strong>Delivery a domicilio o take away en el local.</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="seccion" id="menu" aria-labelledby="t-menu">
+    <div class="wrap">
+      <h2 id="t-menu">Especialidades de la casa</h2>
+      <p class="intro">Tocá una categoría y pedí lo que te guste directo por WhatsApp.</p>
+
+      <div class="tabs" role="tablist" aria-label="Categorías del menú">
+        <button class="tab" role="tab" id="tab-pizzas" aria-controls="panel-pizzas" aria-selected="true">Pizzas<span>Parrilla, piedra o media masa</span></button>
+        <button class="tab" role="tab" id="tab-sandwiches" aria-controls="panel-sandwiches" aria-selected="false" tabindex="-1">Sándwiches XXL<span>En pan de pizza</span></button>
+        <button class="tab" role="tab" id="tab-minutas" aria-controls="panel-minutas" aria-selected="false" tabindex="-1">Empanadas y minutas<span>Calzones, milanesas y platos de olla</span></button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-pizzas" aria-labelledby="tab-pizzas">
+        <div class="coccion">
+          <p>Todas las pizzas se piden en la cocción que prefieras:</p>
+          <b>A la parrilla</b><b>A la piedra</b><b>Media masa</b>
+        </div>
+        <ul class="platos">
+          <li class="plato"><h3>Pizza Nicoletto</h3><p>La pizza de la casa, la que lleva nuestro nombre.</p><a class="pedir" data-pedido="Pizza Nicoletto" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir esta</a></li>
+          <li class="plato"><h3>Bondio Pizza</h3><p>Otra de las especialidades de la casa.</p><a class="pedir" data-pedido="Bondio Pizza" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir esta</a></li>
+          <li class="plato"><h3>Grande de Provolone con Jamón</h3><p>Provolone y jamón sobre una pizza grande.</p><a class="pedir" data-pedido="Grande de Provolone con Jamón" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir esta</a></li>
+          <li class="plato"><h3>Napolitana con Ajo y Albahaca</h3><p>La napolitana de siempre, con ajo y albahaca.</p><a class="pedir" data-pedido="Napolitana con Ajo y Albahaca" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir esta</a></li>
+          <li class="plato"><h3>Fugazza con Provolone</h3><p>Fugazza de cebolla con provolone.</p><a class="pedir" data-pedido="Fugazza con Provolone" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir esta</a></li>
+          <li class="plato"><h3>Jamón y Morrones Asados</h3><p>Jamón con morrones asados.</p><a class="pedir" data-pedido="Jamón y Morrones Asados" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir esta</a></li>
+          <li class="plato"><h3>Rúcula y Crudo</h3><p>Rúcula y jamón crudo.</p><a class="pedir" data-pedido="Rúcula y Crudo" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir esta</a></li>
+          <li class="plato"><h3>Verdura y Salsa Blanca</h3><p>Verduras con salsa blanca.</p><a class="pedir" data-pedido="Verdura y Salsa Blanca" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir esta</a></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-sandwiches" aria-labelledby="tab-sandwiches" hidden>
+        <ul class="platos">
+          <li class="plato estrella"><span class="sello">El clásico más pedido</span><h3>Sándwich de Bondiola en pan de pizza</h3><p>Bondiola en un pan de pizza XXL. Es el que más sale de la casa.</p><a class="pedir" data-pedido="Sándwich de Bondiola en pan de pizza" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir este</a></li>
+          <li class="plato"><h3>Sándwich Nicoletto</h3><p>El sándwich de la casa, armado en pan de pizza.</p><a class="pedir" data-pedido="Sándwich Nicoletto" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir este</a></li>
+          <li class="plato"><h3>Hamburguesas caseras</h3><p>Hamburguesas caseras para pedir con delivery o retirar.</p><a class="pedir" data-pedido="Hamburguesa casera" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir esta</a></li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-minutas" aria-labelledby="tab-minutas" hidden>
+        <ul class="platos">
+          <li class="plato"><h3>Empanadas artesanales</h3><p>Preguntanos por los gustos disponibles del día.</p><a class="pedir" data-pedido="Empanadas artesanales" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir estas</a></li>
+          <li class="plato"><h3>Calzone Napolitano</h3><p>Calzone al estilo napolitano.</p><a class="pedir" data-pedido="Calzone Napolitano" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir este</a></li>
+          <li class="plato"><h3>Milanesas</h3><p>Milanesas de barrio para el almuerzo o la cena.</p><a class="pedir" data-pedido="Milanesas" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir estas</a></li>
+          <li class="plato"><h3>Platos de olla</h3><p>Lentejas al disco y otros platos de olla para los días de frío.</p><a class="pedir" data-pedido="Lentejas al disco / platos de olla" href="https://wa.me/5491139365419" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Pedir estos</a></li>
+        </ul>
+      </div>
+
+      <p class="nota">Precios, promos y disponibilidad del día: consultalos por WhatsApp al hacer tu pedido.</p>
+    </div>
+  </section>
+
+  <section class="seccion sucursales" id="sucursales" aria-labelledby="t-suc">
+    <div class="wrap">
+      <h2 id="t-suc">Dos sucursales, un mismo sabor</h2>
+      <p class="intro">Pasá por el local o pedí con delivery desde Almagro y Caballito.</p>
+      <p class="estado" id="estado-suc" role="status">Consultá el horario de hoy</p>
+
+      <div class="locales">
+        <article class="local">
+          <div>
+            <h3>Almagro</h3>
+            <p class="zona">Sucursal 1</p>
+          </div>
+          <div class="dato">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+            <div><strong>Venezuela 4202</strong>Esquina Treinta y Tres Orientales, CABA</div>
+          </div>
+          <div class="dato">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            <div><strong>Teléfonos del local</strong><a href="tel:+541149016802">4901-6802</a> / <a href="tel:+541149011820">4901-1820</a></div>
+          </div>
+          <div class="dato">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <dl class="horarios">
+              <div data-dias="1,3,4"><dt>Lun, mié y jue</dt><dd>11 a 15 y 20 a 23 hs</dd></div>
+              <div data-dias="5,6"><dt>Vie y sáb</dt><dd>11 a 15 y 20 a 00 hs</dd></div>
+              <div data-dias="0"><dt>Domingo</dt><dd>20 a 00 hs</dd></div>
+            </dl>
+          </div>
+          <a class="btn btn-claro" href="https://www.google.com/maps/search/?api=1&query=Venezuela+4202+Almagro+CABA" target="_blank" rel="noopener">Cómo llegar</a>
+        </article>
+
+        <article class="local">
+          <div>
+            <h3>Caballito</h3>
+            <p class="zona">Sucursal 2</p>
+          </div>
+          <div class="dato">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>
+            <div><strong>Rosario 99</strong>Caballito, CABA</div>
+          </div>
+          <div class="dato">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            <div><strong>Teléfonos del local</strong><a href="tel:+541149016802">4901-6802</a> / <a href="tel:+541149011820">4901-1820</a></div>
+          </div>
+          <div class="dato">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <dl class="horarios">
+              <div data-dias="1,3,4"><dt>Lun, mié y jue</dt><dd>11 a 15 y 20 a 23 hs</dd></div>
+              <div data-dias="5,6"><dt>Vie y sáb</dt><dd>11 a 15 y 20 a 00 hs</dd></div>
+              <div data-dias="0"><dt>Domingo</dt><dd>20 a 00 hs</dd></div>
+            </dl>
+          </div>
+          <a class="btn btn-claro" href="https://www.google.com/maps/search/?api=1&query=Rosario+99+Caballito+CABA" target="_blank" rel="noopener">Cómo llegar</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    <div>
+      <a class="marca" href="#inicio">Nicoletto<small>Parripizza</small></a>
+    </div>
+    <ul class="redes">
+      <li><a href="https://www.instagram.com/nicolettook/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></svg>@nicolettook</a></li>
+      <li><a href="https://www.instagram.com/nicolettoparripizza/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></svg>@nicolettoparripizza</a></li>
+    </ul>
+    <small>Nicoletto Parripizza. Venezuela 4202 (Almagro) y Rosario 99 (Caballito), Ciudad de Buenos Aires. WhatsApp +54 9 11 3936-5419.</small>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/5491139365419?text=Hola%20Nicoletto!%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm0 1.800a8.200 8.200 0 1 1-4.200 15.300l-.3-.2-2.900.8.8-2.800-.2-.3A8.200 8.200 0 0 1 12 3.800zM8.600 7.300c-.2 0-.5.100-.7.400-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300 2.400 1 2.900.8 3.400.7.5 0 1.700-.7 1.900-1.400.2-.7.2-1.300.2-1.400-.1-.1-.3-.2-.6-.4l-1.900-.9c-.3-.1-.5-.1-.7.1l-.9 1.100c-.2.200-.3.200-.6.100-.3-.1-1.200-.5-2.300-1.400-.9-.8-1.400-1.700-1.600-2-.2-.3 0-.4.100-.6l.5-.5c.1-.2.200-.3.300-.5.100-.2 0-.4 0-.5l-.9-2.100c-.2-.5-.4-.5-.6-.5h-.7z"/></svg>
+</a>
+
+<script>
+(function () {
+  var WA = "https://wa.me/5491139365419";
+
+  /* pestañas del menú */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function activar(tab, enfocar) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (enfocar) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () { activar(tab, false); });
+    tab.addEventListener("keydown", function (e) {
+      var k = e.key, n = tabs.length, j = null;
+      if (k === "ArrowRight" || k === "ArrowDown") j = (i + 1) % n;
+      else if (k === "ArrowLeft" || k === "ArrowUp") j = (i - 1 + n) % n;
+      else if (k === "Home") j = 0;
+      else if (k === "End") j = n - 1;
+      if (j !== null) { e.preventDefault(); activar(tabs[j], true); }
+    });
+  });
+
+  /* enlaces de pedido por plato */
+  Array.prototype.forEach.call(document.querySelectorAll("[data-pedido]"), function (a) {
+    var msg = "Hola Nicoletto! Quiero pedir: " + a.getAttribute("data-pedido");
+    a.href = WA + "?text=" + encodeURIComponent(msg);
+  });
+
+  /* horario de hoy y estado abierto/cerrado (hora de Buenos Aires) */
+  var HORARIOS = {
+    0: [[20, 24]],
+    1: [[11, 15], [20, 23]],
+    3: [[11, 15], [20, 23]],
+    4: [[11, 15], [20, 23]],
+    5: [[11, 15], [20, 24]],
+    6: [[11, 15], [20, 24]]
+  };
+  var DIAS = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+  try {
+    var partes = new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/Argentina/Buenos_Aires",
+      weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+    }).formatToParts(new Date());
+    var dia = 0, hora = 0;
+    partes.forEach(function (p) {
+      if (p.type === "weekday") dia = DIAS[p.value];
+      if (p.type === "hour") hora += parseInt(p.value, 10);
+      if (p.type === "minute") hora += parseInt(p.value, 10) / 60;
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll(".horarios [data-dias]"), function (row) {
+      if (row.getAttribute("data-dias").split(",").indexOf(String(dia)) !== -1) row.classList.add("hoy");
+    });
+
+    var turnos = HORARIOS[dia];
+    var texto = "Hoy consultanos el horario por WhatsApp", clase = "";
+    if (turnos) {
+      var abierto = turnos.some(function (t) { return hora >= t[0] && hora < t[1]; });
+      if (abierto) { texto = "Abierto ahora"; clase = "abierto"; }
+      else {
+        var proximo = turnos.filter(function (t) { return t[0] > hora; })[0];
+        texto = proximo ? "Cerrado ahora, abrimos a las " + proximo[0] + ":00 hs" : "Cerrado ahora";
+        clase = "cerrado";
+      }
+    }
+    ["estado", "estado-suc"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      el.textContent = texto;
+      if (clase) el.classList.add(clase);
+    });
+  } catch (e) { /* si falla Intl, queda el texto por defecto */ }
+})();
+</script>
+</body>
+</html>
